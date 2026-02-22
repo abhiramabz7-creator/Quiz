@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Happy Birthday My Ponnu ❤️</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(to right, #ff758c, #ff7eb3);
+            text-align: center;
+            padding: 20px;
+        }
+        .box {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            max-width: 500px;
+            margin: auto;
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+        }
+        h1 {
+            color: white;
+        }
+        button {
+            background: #ff2e63;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+        button:hover {
+            background: #e0004d;
+        }
+    </style>
+</head>
+<body>
+
+<h1>🎂 Happy Birthday My Ponnu ❤️</h1>
+
+<div class="box">
+    <h3>Our Love Quiz 💕</h3>
+
+    <p>1. Where did we first meet?</p>
+    <input type="radio" name="q1" value="correct"> Mozhapilangad<br>
+    <input type="radio" name="q1" value="wrong"> Kannur<br>
+    <input type="radio" name="q1" value="wrong"> College<br>
+
+    <p>2. Who texted first?</p>
+    <input type="radio" name="q2" value="correct"> You 😏<br>
+    <input type="radio" name="q2" value="wrong"> Me<br>
+
+    <p>3. What nickname do I call you?</p>
+    <input type="radio" name="q3" value="correct"> Ponnu ❤️<br>
+    <input type="radio" name="q3" value="wrong"> Baby<br>
+
+    <p>4. Our favorite place together?</p>
+    <input type="radio" name="q4" value="correct"> Kannur Sea View 🌊<br>
+    <input type="radio" name="q4" value="wrong"> Mall<br>
+
+    <p>5. What food do we love eating together?</p>
+    <input type="radio" name="q5" value="correct"> Alfam 🍗<br>
+    <input type="radio" name="q5" value="wrong"> Pizza<br>
+
+    <p>6. What is my favorite thing about you?</p>
+    <input type="radio" name="q6" value="correct"> Eyes 👀<br>
+    <input type="radio" name="q6" value="wrong"> Hair<br>
+
+    <p>7. Who says "I love you" first mostly?</p>
+    <input type="radio" name="q7" value="correct"> You 😚<br>
+    <input type="radio" name="q7" value="wrong"> Me<br>
+
+    <p>8. What color do I like you wearing?</p>
+    <input type="radio" name="q8" value="correct"> Black 🖤<br>
+    <input type="radio" name="q8" value="wrong"> Pink<br>
+
+    <button onclick="checkQuiz()">Submit</button>
+
+    <h2 id="result"></h2>
+</div>
+
+<script>
+function checkQuiz() {
+    let score = 0;
+    let total = 8;
+    let answers = document.querySelectorAll('input[type="radio"]:checked');
+
+    answers.forEach((answer) => {
+        if(answer.value === "correct") {
+            score++;
+        }
+    });
+
+    if(score === total) {
+        document.getElementById("result").innerHTML =
+        "💖 Perfect Score! You know our love story completely! Happy Birthday My Ponnu 🎂❤️ I Love You Forever!";
+    } else {
+        document.getElementById("result").innerHTML =
+        "🥰 No matter the score, you are my forever person. Happy Birthday My Love ❤️";
+    }
+}
+</script>
+
+</body>
+</html>
